@@ -1,0 +1,13 @@
+<h1>Rooms</h1>
+
+<div class="room-grid">
+  @for (room of rooms(); track room.id) {
+    <div class="room">
+      <h2>Room {{ room.roomNumber }}</h2>
+      <p>{{ room.type }} - {{ room.beds }}</p>
+      <p>${{ room.pricePerNight }} per night</p>
+      <p>{{ room.status }}</p>
+      <a [routerLink]="['/rooms', room.id]">View details</a>
+    </div>
+  }
+</div>

@@ -1,0 +1,36 @@
+<h1>Request a Booking</h1>
+
+<form>
+  <div class="field">
+    <label for="guestName">Guest Name</label>
+    <input id="guestName" name="guestName" type="text" />
+  </div>
+
+  <div class="field">
+    <label for="email">Email</label>
+    <input id="email" name="email" type="email" />
+  </div>
+
+  <div class="field">
+    <label for="guests">Number of Guests</label>
+    <input id="guests" name="guests" type="number" />
+  </div>
+
+  <div class="field">
+    <label for="roomType">Room Type</label>
+    <select id="roomType" name="roomType">
+      <option value="">Select a room type</option>
+      <option value="Standard">Standard</option>
+      <option value="Deluxe">Deluxe</option>
+      <option value="Suite">Suite</option>
+      <option value="Accessible">Accessible</option>
+    </select>
+  </div>
+
+  <div class="field">
+    <label for="requests">Special Requests</label>
+    <textarea id="requests" name="requests" rows="4"></textarea>
+  </div>
+
+  <button type="submit">Request Booking</button>
+</form>

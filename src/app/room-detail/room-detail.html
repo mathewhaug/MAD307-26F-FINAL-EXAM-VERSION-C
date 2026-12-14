@@ -1,0 +1,15 @@
+@if (room(); as room) {
+  <h1>Room {{ room.roomNumber }}</h1>
+  <p><strong>Type:</strong> {{ room.type }}</p>
+  <p><strong>Floor:</strong> {{ room.floor }}</p>
+  <p><strong>Beds:</strong> {{ room.beds }}</p>
+  <p><strong>Max Guests:</strong> {{ room.maxGuests }}</p>
+  <p><strong>Price:</strong> ${{ room.pricePerNight }} per night</p>
+  <p><strong>Status:</strong> {{ room.status }}</p>
+  <p><strong>Amenities:</strong> {{ room.amenities }}</p>
+  <p>{{ room.description }}</p>
+} @else {
+  <p>No room loaded</p>
+}
+
+<a routerLink="/">Back to rooms</a>
